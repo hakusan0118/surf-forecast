@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-16T18:14:08+08:00",
+  "updated": "2026-12-17T00:14:24+08:00",
   "locations": [
     {
       "name": "Hualien-Beibin",
@@ -13,12 +13,12 @@
           "wind_kts": "7",
           "beaufort": "3",
           "wind_direction": "西北風",
-          "wave_height": "1.7",
+          "wave_height": "1.8",
           "wave_direction": "東北",
-          "wave_period": "7.4",
-          "score": 70,
+          "wave_period": "7.3",
+          "score": 73,
           "rating": "Good",
-          "tide_status": "退潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -29,9 +29,9 @@
           "wave_height": "1.7",
           "wave_direction": "東北",
           "wave_period": "7.0",
-          "score": 65,
+          "score": 68,
           "rating": "Fair",
-          "tide_status": "退潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -41,7 +41,7 @@
           "wind_direction": "偏北風",
           "wave_height": "1.7",
           "wave_direction": "東北",
-          "wave_period": "6.6",
+          "wave_period": "6.8",
           "score": 67,
           "rating": "Fair",
           "tide_status": "乾潮"
@@ -54,7 +54,7 @@
           "wind_direction": "偏北風",
           "wave_height": "1.7",
           "wave_direction": "東北",
-          "wave_period": "6.4",
+          "wave_period": "6.6",
           "score": 69,
           "rating": "Fair",
           "tide_status": "漲潮"
@@ -66,10 +66,10 @@
           "beaufort": "3",
           "wind_direction": "東北風",
           "wave_height": "1.7",
-          "wave_direction": "偏東",
-          "wave_period": "6.3",
-          "score": 60,
-          "rating": "Fair",
+          "wave_direction": "東北",
+          "wave_period": "6.5",
+          "score": 49,
+          "rating": "Poor",
           "tide_status": "滿潮"
         },
         {
@@ -79,9 +79,9 @@
           "beaufort": "5",
           "wind_direction": "偏北風",
           "wave_height": "1.7",
-          "wave_direction": "偏東",
+          "wave_direction": "東北",
           "wave_period": "6.1",
-          "score": 69,
+          "score": 58,
           "rating": "Fair",
           "tide_status": "中潮"
         },
@@ -91,7 +91,7 @@
           "wind_kts": "19",
           "beaufort": "5",
           "wind_direction": "東北風",
-          "wave_height": "1.8",
+          "wave_height": "1.9",
           "wave_direction": "東北",
           "wave_period": "5.9",
           "score": 42,
@@ -104,10 +104,10 @@
           "wind_kts": "19",
           "beaufort": "5",
           "wind_direction": "東北風",
-          "wave_height": "1.9",
+          "wave_height": "2.2",
           "wave_direction": "東北",
           "wave_period": "5.8",
-          "score": 42,
+          "score": 37,
           "rating": "Poor",
           "tide_status": "中潮"
         }
@@ -126,10 +126,10 @@
           "wind_direction": "東北風",
           "wave_height": "1.8",
           "wave_direction": "東北",
-          "wave_period": "7.4",
-          "score": 68,
+          "wave_period": "7.3",
+          "score": 58,
           "rating": "Fair",
-          "tide_status": "退潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -142,7 +142,7 @@
           "wave_period": "7.0",
           "score": 45,
           "rating": "Poor",
-          "tide_status": "退潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -152,7 +152,7 @@
           "wind_direction": "東北風",
           "wave_height": "1.7",
           "wave_direction": "東北",
-          "wave_period": "6.6",
+          "wave_period": "6.8",
           "score": 45,
           "rating": "Poor",
           "tide_status": "乾潮"
@@ -165,7 +165,7 @@
           "wind_direction": "東北風",
           "wave_height": "1.7",
           "wave_direction": "東北",
-          "wave_period": "6.4",
+          "wave_period": "6.6",
           "score": 52,
           "rating": "Fair",
           "tide_status": "漲潮"
@@ -178,7 +178,7 @@
           "wind_direction": "東北風",
           "wave_height": "1.7",
           "wave_direction": "東北",
-          "wave_period": "6.3",
+          "wave_period": "6.5",
           "score": 60,
           "rating": "Fair",
           "tide_status": "滿潮"
@@ -190,9 +190,9 @@
           "beaufort": "5",
           "wind_direction": "東北風",
           "wave_height": "1.7",
-          "wave_direction": "偏東",
+          "wave_direction": "東北",
           "wave_period": "6.1",
-          "score": 57,
+          "score": 52,
           "rating": "Fair",
           "tide_status": "中潮"
         },
@@ -202,7 +202,7 @@
           "wind_kts": "19",
           "beaufort": "5",
           "wind_direction": "東北風",
-          "wave_height": "1.8",
+          "wave_height": "1.9",
           "wave_direction": "東北",
           "wave_period": "5.8",
           "score": 37,
@@ -215,11 +215,11 @@
           "wind_kts": "18",
           "beaufort": "5",
           "wind_direction": "東北風",
-          "wave_height": "2.0",
-          "wave_direction": "偏東",
-          "wave_period": "5.8",
-          "score": 51,
-          "rating": "Fair",
+          "wave_height": "2.3",
+          "wave_direction": "東北",
+          "wave_period": "5.9",
+          "score": 42,
+          "rating": "Poor",
           "tide_status": "中潮"
         }
       ]
@@ -237,7 +237,7 @@
           "wind_direction": "偏北風",
           "wave_height": "1.1",
           "wave_direction": "西北",
-          "wave_period": "4.4",
+          "wave_period": "4.3",
           "score": 50,
           "rating": "Fair",
           "tide_status": "滿潮"
@@ -250,7 +250,7 @@
           "wind_direction": "偏北風",
           "wave_height": "1.0",
           "wave_direction": "西北",
-          "wave_period": "4.6",
+          "wave_period": "4.5",
           "score": 53,
           "rating": "Fair",
           "tide_status": "退潮"
@@ -300,9 +300,9 @@
           "wind_kts": "11",
           "beaufort": "4",
           "wind_direction": "西北風",
-          "wave_height": "1.0",
+          "wave_height": "0.9",
           "wave_direction": "西北",
-          "wave_period": "3.9",
+          "wave_period": "3.7",
           "score": 43,
           "rating": "Poor",
           "tide_status": "滿潮"
@@ -313,9 +313,9 @@
           "wind_kts": "10",
           "beaufort": "3",
           "wind_direction": "偏北風",
-          "wave_height": "1.0",
+          "wave_height": "1.1",
           "wave_direction": "西北",
-          "wave_period": "4.1",
+          "wave_period": "4.0",
           "score": 53,
           "rating": "Fair",
           "tide_status": "退潮"
@@ -326,7 +326,7 @@
           "wind_kts": "10",
           "beaufort": "3",
           "wind_direction": "偏北風",
-          "wave_height": "1.0",
+          "wave_height": "1.1",
           "wave_direction": "西北",
           "wave_period": "4.4",
           "score": 57,
@@ -348,7 +348,7 @@
           "wind_direction": "偏北風",
           "wave_height": "0.8",
           "wave_direction": "西北",
-          "wave_period": "4.3",
+          "wave_period": "4.2",
           "score": 16,
           "rating": "Poor",
           "tide_status": "滿潮"
@@ -359,10 +359,10 @@
           "wind_kts": "10",
           "beaufort": "3",
           "wind_direction": "東北風",
-          "wave_height": "0.8",
+          "wave_height": "0.7",
           "wave_direction": "西北",
-          "wave_period": "4.5",
-          "score": 21,
+          "wave_period": "4.4",
+          "score": 20,
           "rating": "Poor",
           "tide_status": "退潮"
         },
@@ -374,7 +374,7 @@
           "wind_direction": "東北風",
           "wave_height": "0.7",
           "wave_direction": "西北",
-          "wave_period": "4.4",
+          "wave_period": "4.3",
           "score": 20,
           "rating": "Poor",
           "tide_status": "退潮"
@@ -387,7 +387,7 @@
           "wind_direction": "偏北風",
           "wave_height": "0.6",
           "wave_direction": "西北",
-          "wave_period": "4.2",
+          "wave_period": "4.1",
           "score": 13,
           "rating": "Poor",
           "tide_status": "乾潮"
@@ -411,10 +411,10 @@
           "wind_kts": "13",
           "beaufort": "4",
           "wind_direction": "偏北風",
-          "wave_height": "0.7",
+          "wave_height": "0.8",
           "wave_direction": "西北",
           "wave_period": "3.6",
-          "score": 15,
+          "score": 16,
           "rating": "Poor",
           "tide_status": "滿潮"
         },
@@ -424,10 +424,10 @@
           "wind_kts": "14",
           "beaufort": "4",
           "wind_direction": "偏北風",
-          "wave_height": "0.7",
+          "wave_height": "0.9",
           "wave_direction": "西北",
-          "wave_period": "3.9",
-          "score": 23,
+          "wave_period": "3.8",
+          "score": 27,
           "rating": "Poor",
           "tide_status": "中潮"
         },
@@ -437,10 +437,10 @@
           "wind_kts": "12",
           "beaufort": "4",
           "wind_direction": "偏北風",
-          "wave_height": "0.7",
+          "wave_height": "0.8",
           "wave_direction": "西北",
-          "wave_period": "4.4",
-          "score": 15,
+          "wave_period": "4.1",
+          "score": 16,
           "rating": "Poor",
           "tide_status": "乾潮"
         }
@@ -460,9 +460,9 @@
           "wave_height": "2.3",
           "wave_direction": "偏北",
           "wave_period": "6.1",
-          "score": 61,
+          "score": 57,
           "rating": "Fair",
-          "tide_status": "漲潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -470,9 +470,9 @@
           "wind_kts": "23",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "2.1",
+          "wave_height": "2.3",
           "wave_direction": "偏北",
-          "wave_period": "6.0",
+          "wave_period": "6.1",
           "score": 59,
           "rating": "Fair",
           "tide_status": "滿潮"
@@ -483,7 +483,7 @@
           "wind_kts": "23",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "1.9",
+          "wave_height": "2.0",
           "wave_direction": "偏北",
           "wave_period": "5.9",
           "score": 52,
@@ -496,7 +496,7 @@
           "wind_kts": "20",
           "beaufort": "5",
           "wind_direction": "東北風",
-          "wave_height": "2.0",
+          "wave_height": "1.9",
           "wave_direction": "偏北",
           "wave_period": "5.9",
           "score": 49,
@@ -509,7 +509,7 @@
           "wind_kts": "22",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "2.5",
+          "wave_height": "2.4",
           "wave_direction": "偏北",
           "wave_period": "5.9",
           "score": 52,
@@ -522,7 +522,7 @@
           "wind_kts": "26",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "2.6",
+          "wave_height": "3.1",
           "wave_direction": "偏北",
           "wave_period": "6.2",
           "score": 56,
@@ -535,7 +535,7 @@
           "wind_kts": "27",
           "beaufort": "7",
           "wind_direction": "東北風",
-          "wave_height": "2.8",
+          "wave_height": "2.9",
           "wave_direction": "偏北",
           "wave_period": "6.4",
           "score": 50,
@@ -568,12 +568,12 @@
           "wind_kts": "22",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "2.2",
+          "wave_height": "2.0",
           "wave_direction": "東北",
           "wave_period": "6.0",
-          "score": 40,
+          "score": 42,
           "rating": "Poor",
-          "tide_status": "滿潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -581,12 +581,12 @@
           "wind_kts": "20",
           "beaufort": "5",
           "wind_direction": "東北風",
-          "wave_height": "2.1",
+          "wave_height": "2.0",
           "wave_direction": "東北",
           "wave_period": "6.1",
-          "score": 48,
+          "score": 42,
           "rating": "Poor",
-          "tide_status": "中潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -594,9 +594,9 @@
           "wind_kts": "21",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "2.1",
+          "wave_height": "2.0",
           "wave_direction": "東北",
-          "wave_period": "6.0",
+          "wave_period": "6.1",
           "score": 40,
           "rating": "Poor",
           "tide_status": "乾潮"
@@ -607,7 +607,7 @@
           "wind_kts": "22",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "2.1",
+          "wave_height": "2.2",
           "wave_direction": "東北",
           "wave_period": "5.9",
           "score": 41,
@@ -620,7 +620,7 @@
           "wind_kts": "23",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "2.2",
+          "wave_height": "2.3",
           "wave_direction": "東北",
           "wave_period": "5.8",
           "score": 41,
@@ -646,10 +646,10 @@
           "wind_kts": "21",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "2.3",
+          "wave_height": "2.4",
           "wave_direction": "東北",
           "wave_period": "5.8",
-          "score": 41,
+          "score": 36,
           "rating": "Poor",
           "tide_status": "退潮"
         },
@@ -661,7 +661,7 @@
           "wind_direction": "東北風",
           "wave_height": "2.5",
           "wave_direction": "東北",
-          "wave_period": "5.8",
+          "wave_period": "5.7",
           "score": 36,
           "rating": "Poor",
           "tide_status": "漲潮"
@@ -679,12 +679,12 @@
           "wind_kts": "19",
           "beaufort": "5",
           "wind_direction": "東北風",
-          "wave_height": "2.0",
+          "wave_height": "1.9",
           "wave_direction": "東北",
           "wave_period": "6.1",
-          "score": 40,
+          "score": 39,
           "rating": "Poor",
-          "tide_status": "滿潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -692,12 +692,12 @@
           "wind_kts": "18",
           "beaufort": "5",
           "wind_direction": "東北風",
-          "wave_height": "2.0",
+          "wave_height": "1.9",
           "wave_direction": "東北",
           "wave_period": "6.2",
-          "score": 45,
+          "score": 39,
           "rating": "Poor",
-          "tide_status": "中潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -718,7 +718,7 @@
           "wind_kts": "19",
           "beaufort": "5",
           "wind_direction": "東北風",
-          "wave_height": "1.9",
+          "wave_height": "2.0",
           "wave_direction": "東北",
           "wave_period": "5.9",
           "score": 40,
@@ -744,9 +744,9 @@
           "wind_kts": "19",
           "beaufort": "5",
           "wind_direction": "東北風",
-          "wave_height": "2.2",
+          "wave_height": "2.1",
           "wave_direction": "東北",
-          "wave_period": "5.8",
+          "wave_period": "5.7",
           "score": 37,
           "rating": "Poor",
           "tide_status": "滿潮"
@@ -759,7 +759,7 @@
           "wind_direction": "東北風",
           "wave_height": "2.3",
           "wave_direction": "東北",
-          "wave_period": "5.8",
+          "wave_period": "5.7",
           "score": 40,
           "rating": "Poor",
           "tide_status": "退潮"
@@ -772,7 +772,7 @@
           "wind_direction": "東北風",
           "wave_height": "2.4",
           "wave_direction": "東北",
-          "wave_period": "5.8",
+          "wave_period": "5.7",
           "score": 34,
           "rating": "Poor",
           "tide_status": "漲潮"
@@ -790,12 +790,12 @@
           "wind_kts": "17",
           "beaufort": "5",
           "wind_direction": "東北風",
-          "wave_height": "1.6",
+          "wave_height": "1.5",
           "wave_direction": "偏東",
-          "wave_period": "5.6",
-          "score": 59,
+          "wave_period": "5.5",
+          "score": 61,
           "rating": "Fair",
-          "tide_status": "退潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -803,12 +803,12 @@
           "wind_kts": "17",
           "beaufort": "5",
           "wind_direction": "東北風",
-          "wave_height": "1.6",
+          "wave_height": "1.5",
           "wave_direction": "偏東",
           "wave_period": "5.7",
-          "score": 59,
+          "score": 61,
           "rating": "Fair",
-          "tide_status": "退潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -816,9 +816,9 @@
           "wind_kts": "18",
           "beaufort": "5",
           "wind_direction": "東北風",
-          "wave_height": "1.5",
+          "wave_height": "1.4",
           "wave_direction": "偏東",
-          "wave_period": "5.8",
+          "wave_period": "5.7",
           "score": 61,
           "rating": "Fair",
           "tide_status": "乾潮"
@@ -842,9 +842,9 @@
           "wind_kts": "22",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "1.5",
+          "wave_height": "1.6",
           "wave_direction": "偏東",
-          "wave_period": "5.5",
+          "wave_period": "5.4",
           "score": 54,
           "rating": "Fair",
           "tide_status": "滿潮"
@@ -857,7 +857,7 @@
           "wind_direction": "東北風",
           "wave_height": "1.6",
           "wave_direction": "偏東",
-          "wave_period": "5.5",
+          "wave_period": "5.4",
           "score": 57,
           "rating": "Fair",
           "tide_status": "退潮"
@@ -868,7 +868,7 @@
           "wind_kts": "22",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "1.7",
+          "wave_height": "1.6",
           "wave_direction": "偏東",
           "wave_period": "5.6",
           "score": 61,
@@ -881,7 +881,7 @@
           "wind_kts": "23",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "1.7",
+          "wave_height": "1.6",
           "wave_direction": "偏東",
           "wave_period": "5.6",
           "score": 61,
@@ -901,12 +901,12 @@
           "wind_kts": "19",
           "beaufort": "5",
           "wind_direction": "偏北風",
-          "wave_height": "1.5",
+          "wave_height": "1.4",
           "wave_direction": "偏北",
           "wave_period": "4.8",
-          "score": 42,
+          "score": 36,
           "rating": "Poor",
-          "tide_status": "中潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -953,9 +953,9 @@
           "wind_kts": "15",
           "beaufort": "4",
           "wind_direction": "偏北風",
-          "wave_height": "1.3",
+          "wave_height": "1.4",
           "wave_direction": "偏北",
-          "wave_period": "4.4",
+          "wave_period": "4.5",
           "score": 47,
           "rating": "Poor",
           "tide_status": "漲潮"
@@ -966,10 +966,10 @@
           "wind_kts": "18",
           "beaufort": "5",
           "wind_direction": "偏北風",
-          "wave_height": "1.5",
+          "wave_height": "1.9",
           "wave_direction": "偏北",
           "wave_period": "4.5",
-          "score": 37,
+          "score": 32,
           "rating": "Poor",
           "tide_status": "滿潮"
         },
@@ -979,9 +979,9 @@
           "wind_kts": "20",
           "beaufort": "5",
           "wind_direction": "偏北風",
-          "wave_height": "1.5",
+          "wave_height": "1.7",
           "wave_direction": "偏北",
-          "wave_period": "4.9",
+          "wave_period": "4.7",
           "score": 39,
           "rating": "Poor",
           "tide_status": "退潮"
@@ -992,9 +992,9 @@
           "wind_kts": "18",
           "beaufort": "5",
           "wind_direction": "偏北風",
-          "wave_height": "1.5",
+          "wave_height": "1.7",
           "wave_direction": "偏北",
-          "wave_period": "5.1",
+          "wave_period": "5.0",
           "score": 40,
           "rating": "Poor",
           "tide_status": "乾潮"
@@ -1014,10 +1014,10 @@
           "wind_direction": "偏東風",
           "wave_height": "1.8",
           "wave_direction": "東北",
-          "wave_period": "6.2",
-          "score": 51,
+          "wave_period": "6.0",
+          "score": 50,
           "rating": "Fair",
-          "tide_status": "滿潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -1026,11 +1026,11 @@
           "beaufort": "5",
           "wind_direction": "東南風",
           "wave_height": "1.8",
-          "wave_direction": "東北",
+          "wave_direction": "偏東",
           "wave_period": "5.9",
-          "score": 50,
-          "rating": "Fair",
-          "tide_status": "退潮"
+          "score": 48,
+          "rating": "Poor",
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -1090,9 +1090,9 @@
           "wind_kts": "21",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "2.4",
+          "wave_height": "2.6",
           "wave_direction": "東北",
-          "wave_period": "5.6",
+          "wave_period": "5.5",
           "score": 31,
           "rating": "Poor",
           "tide_status": "乾潮"
@@ -1103,9 +1103,9 @@
           "wind_kts": "20",
           "beaufort": "5",
           "wind_direction": "偏東風",
-          "wave_height": "2.5",
+          "wave_height": "2.7",
           "wave_direction": "東北",
-          "wave_period": "5.8",
+          "wave_period": "5.7",
           "score": 37,
           "rating": "Poor",
           "tide_status": "漲潮"
@@ -1125,10 +1125,10 @@
           "wind_direction": "偏東風",
           "wave_height": "1.8",
           "wave_direction": "東北",
-          "wave_period": "6.2",
-          "score": 43,
+          "wave_period": "6.0",
+          "score": 45,
           "rating": "Poor",
-          "tide_status": "滿潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -1137,11 +1137,11 @@
           "beaufort": "5",
           "wind_direction": "東南風",
           "wave_height": "1.8",
-          "wave_direction": "東北",
+          "wave_direction": "偏東",
           "wave_period": "5.9",
-          "score": 44,
+          "score": 46,
           "rating": "Poor",
-          "tide_status": "退潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-17",
@@ -1201,9 +1201,9 @@
           "wind_kts": "21",
           "beaufort": "6",
           "wind_direction": "東北風",
-          "wave_height": "2.4",
+          "wave_height": "2.6",
           "wave_direction": "東北",
-          "wave_period": "5.6",
+          "wave_period": "5.5",
           "score": 28,
           "rating": "Poor",
           "tide_status": "乾潮"
@@ -1214,9 +1214,9 @@
           "wind_kts": "20",
           "beaufort": "5",
           "wind_direction": "偏東風",
-          "wave_height": "2.5",
+          "wave_height": "2.7",
           "wave_direction": "東北",
-          "wave_period": "5.8",
+          "wave_period": "5.7",
           "score": 31,
           "rating": "Poor",
           "tide_status": "漲潮"
