@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-21T22:40:10+08:00",
+  "updated": "2026-12-22T00:14:13+08:00",
   "source": "F-D0047-095",
   "tide_source": "F-A0021-001",
-  "tide_updated": "2026-12-21T00:07:02+08:00",
+  "tide_updated": "2026-12-22T00:07:02+08:00",
   "daylight_source": "A-B0062-001",
   "daylight_updated": null,
   "locations": [
@@ -20,9 +20,9 @@
           "wave_height": "2.4",
           "wave_direction": "偏北",
           "wave_period": "6.6",
-          "score": 52,
+          "score": 53,
           "rating": "Fair",
-          "tide_status": "退潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -327,37 +327,6 @@
       "tide_location_name": "苗栗縣苑裡鎮",
       "tides": [
         {
-          "date": "2026-12-21",
-          "lunar_date": "2026-11-13",
-          "tide_range": "中",
-          "events": [
-            {
-              "time": "01:38",
-              "datetime": "2026-12-21T01:38:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-229"
-            },
-            {
-              "time": "08:14",
-              "datetime": "2026-12-21T08:14:00+08:00",
-              "type": "滿潮",
-              "height_cm": "175"
-            },
-            {
-              "time": "14:24",
-              "datetime": "2026-12-21T14:24:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-161"
-            },
-            {
-              "time": "20:20",
-              "datetime": "2026-12-21T20:20:00+08:00",
-              "type": "滿潮",
-              "height_cm": "189"
-            }
-          ]
-        },
-        {
           "date": "2026-12-22",
           "lunar_date": "2026-11-14",
           "tide_range": "大",
@@ -520,9 +489,9 @@
           "wave_height": "1.6",
           "wave_direction": "偏北",
           "wave_period": "5.0",
-          "score": 51,
-          "rating": "Fair",
-          "tide_status": "退潮"
+          "score": 49,
+          "rating": "Poor",
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -826,37 +795,6 @@
       ],
       "tide_location_name": "臺南市將軍區",
       "tides": [
-        {
-          "date": "2026-12-21",
-          "lunar_date": "2026-11-13",
-          "tide_range": "中",
-          "events": [
-            {
-              "time": "00:58",
-              "datetime": "2026-12-21T00:58:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-74"
-            },
-            {
-              "time": "07:53",
-              "datetime": "2026-12-21T07:53:00+08:00",
-              "type": "滿潮",
-              "height_cm": "48"
-            },
-            {
-              "time": "12:59",
-              "datetime": "2026-12-21T12:59:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-24"
-            },
-            {
-              "time": "19:25",
-              "datetime": "2026-12-21T19:25:00+08:00",
-              "type": "滿潮",
-              "height_cm": "81"
-            }
-          ]
-        },
         {
           "date": "2026-12-22",
           "lunar_date": "2026-11-14",
@@ -1327,37 +1265,6 @@
       "tide_location_name": "高雄市永安區",
       "tides": [
         {
-          "date": "2026-12-21",
-          "lunar_date": "2026-11-13",
-          "tide_range": "中",
-          "events": [
-            {
-              "time": "00:03",
-              "datetime": "2026-12-21T00:03:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-52"
-            },
-            {
-              "time": "06:46",
-              "datetime": "2026-12-21T06:46:00+08:00",
-              "type": "滿潮",
-              "height_cm": "-9"
-            },
-            {
-              "time": "10:51",
-              "datetime": "2026-12-21T10:51:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-20"
-            },
-            {
-              "time": "17:21",
-              "datetime": "2026-12-21T17:21:00+08:00",
-              "type": "滿潮",
-              "height_cm": "36"
-            }
-          ]
-        },
-        {
           "date": "2026-12-22",
           "lunar_date": "2026-11-14",
           "tide_range": "大",
@@ -1791,31 +1698,6 @@
       "tide_location_name": "高雄市旗津區",
       "tides": [
         {
-          "date": "2026-12-21",
-          "lunar_date": "2026-11-13",
-          "tide_range": "中",
-          "events": [
-            {
-              "time": "05:33",
-              "datetime": "2026-12-21T05:33:00+08:00",
-              "type": "滿潮",
-              "height_cm": "3"
-            },
-            {
-              "time": "09:50",
-              "datetime": "2026-12-21T09:50:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-9"
-            },
-            {
-              "time": "17:07",
-              "datetime": "2026-12-21T17:07:00+08:00",
-              "type": "滿潮",
-              "height_cm": "54"
-            }
-          ]
-        },
-        {
           "date": "2026-12-22",
           "lunar_date": "2026-11-14",
           "tide_range": "大",
@@ -1978,9 +1860,9 @@
           "wave_height": "2.3",
           "wave_direction": "東北",
           "wave_period": "6.1",
-          "score": 37,
+          "score": 39,
           "rating": "Poor",
-          "tide_status": "乾潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -1991,9 +1873,9 @@
           "wave_height": "2.2",
           "wave_direction": "東北",
           "wave_period": "6.0",
-          "score": 42,
+          "score": 39,
           "rating": "Poor",
-          "tide_status": "漲潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -2285,37 +2167,6 @@
       "tide_location_name": "宜蘭縣頭城鎮",
       "tides": [
         {
-          "date": "2026-12-21",
-          "lunar_date": "2026-11-13",
-          "tide_range": "中",
-          "events": [
-            {
-              "time": "04:46",
-              "datetime": "2026-12-21T04:46:00+08:00",
-              "type": "滿潮",
-              "height_cm": "8"
-            },
-            {
-              "time": "09:43",
-              "datetime": "2026-12-21T09:43:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-26"
-            },
-            {
-              "time": "15:39",
-              "datetime": "2026-12-21T15:39:00+08:00",
-              "type": "滿潮",
-              "height_cm": "37"
-            },
-            {
-              "time": "22:54",
-              "datetime": "2026-12-21T22:54:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-99"
-            }
-          ]
-        },
-        {
           "date": "2026-12-22",
           "lunar_date": "2026-11-14",
           "tide_range": "大",
@@ -2472,9 +2323,9 @@
           "wave_height": "2.3",
           "wave_direction": "東北",
           "wave_period": "6.1",
-          "score": 40,
+          "score": 42,
           "rating": "Poor",
-          "tide_status": "乾潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -2485,9 +2336,9 @@
           "wave_height": "2.2",
           "wave_direction": "東北",
           "wave_period": "6.0",
-          "score": 48,
+          "score": 44,
           "rating": "Poor",
-          "tide_status": "漲潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -2779,37 +2630,6 @@
       "tide_location_name": "宜蘭縣頭城鎮",
       "tides": [
         {
-          "date": "2026-12-21",
-          "lunar_date": "2026-11-13",
-          "tide_range": "中",
-          "events": [
-            {
-              "time": "04:46",
-              "datetime": "2026-12-21T04:46:00+08:00",
-              "type": "滿潮",
-              "height_cm": "8"
-            },
-            {
-              "time": "09:43",
-              "datetime": "2026-12-21T09:43:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-26"
-            },
-            {
-              "time": "15:39",
-              "datetime": "2026-12-21T15:39:00+08:00",
-              "type": "滿潮",
-              "height_cm": "37"
-            },
-            {
-              "time": "22:54",
-              "datetime": "2026-12-21T22:54:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-99"
-            }
-          ]
-        },
-        {
           "date": "2026-12-22",
           "lunar_date": "2026-11-14",
           "tide_range": "大",
@@ -2966,9 +2786,9 @@
           "wave_height": "2.4",
           "wave_direction": "東北",
           "wave_period": "7.0",
-          "score": 66,
+          "score": 62,
           "rating": "Fair",
-          "tide_status": "漲潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -2979,9 +2799,9 @@
           "wave_height": "2.3",
           "wave_direction": "東北",
           "wave_period": "6.9",
-          "score": 63,
+          "score": 59,
           "rating": "Fair",
-          "tide_status": "漲潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -3273,37 +3093,6 @@
       "tide_location_name": "花蓮縣吉安鄉",
       "tides": [
         {
-          "date": "2026-12-21",
-          "lunar_date": "2026-11-13",
-          "tide_range": "中",
-          "events": [
-            {
-              "time": "04:08",
-              "datetime": "2026-12-21T04:08:00+08:00",
-              "type": "滿潮",
-              "height_cm": "48"
-            },
-            {
-              "time": "09:21",
-              "datetime": "2026-12-21T09:21:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-2"
-            },
-            {
-              "time": "15:29",
-              "datetime": "2026-12-21T15:29:00+08:00",
-              "type": "滿潮",
-              "height_cm": "79"
-            },
-            {
-              "time": "22:29",
-              "datetime": "2026-12-21T22:29:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-63"
-            }
-          ]
-        },
-        {
           "date": "2026-12-22",
           "lunar_date": "2026-11-14",
           "tide_range": "大",
@@ -3462,7 +3251,7 @@
           "wave_period": "7.1",
           "score": 43,
           "rating": "Poor",
-          "tide_status": "漲潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -3475,7 +3264,7 @@
           "wave_period": "7.0",
           "score": 63,
           "rating": "Fair",
-          "tide_status": "漲潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -3767,37 +3556,6 @@
       "tide_location_name": "花蓮縣花蓮市",
       "tides": [
         {
-          "date": "2026-12-21",
-          "lunar_date": "2026-11-13",
-          "tide_range": "中",
-          "events": [
-            {
-              "time": "04:08",
-              "datetime": "2026-12-21T04:08:00+08:00",
-              "type": "滿潮",
-              "height_cm": "48"
-            },
-            {
-              "time": "09:21",
-              "datetime": "2026-12-21T09:21:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-2"
-            },
-            {
-              "time": "15:29",
-              "datetime": "2026-12-21T15:29:00+08:00",
-              "type": "滿潮",
-              "height_cm": "79"
-            },
-            {
-              "time": "22:29",
-              "datetime": "2026-12-21T22:29:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-63"
-            }
-          ]
-        },
-        {
           "date": "2026-12-22",
           "lunar_date": "2026-11-14",
           "tide_range": "大",
@@ -3954,9 +3712,9 @@
           "wave_height": "2.1",
           "wave_direction": "偏東",
           "wave_period": "5.1",
-          "score": 56,
+          "score": 53,
           "rating": "Fair",
-          "tide_status": "乾潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -3967,9 +3725,9 @@
           "wave_height": "2.1",
           "wave_direction": "偏東",
           "wave_period": "5.2",
-          "score": 56,
+          "score": 53,
           "rating": "Fair",
-          "tide_status": "中潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -4261,37 +4019,6 @@
       "tide_location_name": "屏東縣恆春鎮",
       "tides": [
         {
-          "date": "2026-12-21",
-          "lunar_date": "2026-11-13",
-          "tide_range": "中",
-          "events": [
-            {
-              "time": "05:03",
-              "datetime": "2026-12-21T05:03:00+08:00",
-              "type": "滿潮",
-              "height_cm": "-9"
-            },
-            {
-              "time": "08:36",
-              "datetime": "2026-12-21T08:36:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-22"
-            },
-            {
-              "time": "15:44",
-              "datetime": "2026-12-21T15:44:00+08:00",
-              "type": "滿潮",
-              "height_cm": "54"
-            },
-            {
-              "time": "23:55",
-              "datetime": "2026-12-21T23:55:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-71"
-            }
-          ]
-        },
-        {
           "date": "2026-12-22",
           "lunar_date": "2026-11-14",
           "tide_range": "大",
@@ -4448,9 +4175,9 @@
           "wave_height": "3.2",
           "wave_direction": "東北",
           "wave_period": "6.6",
-          "score": 34,
+          "score": 36,
           "rating": "Poor",
-          "tide_status": "乾潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -4461,9 +4188,9 @@
           "wave_height": "3.1",
           "wave_direction": "東北",
           "wave_period": "6.5",
-          "score": 39,
+          "score": 36,
           "rating": "Poor",
-          "tide_status": "漲潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -4755,37 +4482,6 @@
       "tide_location_name": "屏東縣滿州鄉",
       "tides": [
         {
-          "date": "2026-12-21",
-          "lunar_date": "2026-11-13",
-          "tide_range": "中",
-          "events": [
-            {
-              "time": "04:53",
-              "datetime": "2026-12-21T04:53:00+08:00",
-              "type": "滿潮",
-              "height_cm": "53"
-            },
-            {
-              "time": "09:55",
-              "datetime": "2026-12-21T09:55:00+08:00",
-              "type": "乾潮",
-              "height_cm": "18"
-            },
-            {
-              "time": "15:50",
-              "datetime": "2026-12-21T15:50:00+08:00",
-              "type": "滿潮",
-              "height_cm": "78"
-            },
-            {
-              "time": "23:01",
-              "datetime": "2026-12-21T23:01:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-34"
-            }
-          ]
-        },
-        {
           "date": "2026-12-22",
           "lunar_date": "2026-11-14",
           "tide_range": "大",
@@ -4942,9 +4638,9 @@
           "wave_height": "3.0",
           "wave_direction": "東北",
           "wave_period": "6.5",
-          "score": 30,
+          "score": 33,
           "rating": "Poor",
-          "tide_status": "乾潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -4955,9 +4651,9 @@
           "wave_height": "2.8",
           "wave_direction": "東北",
           "wave_period": "6.4",
-          "score": 38,
+          "score": 33,
           "rating": "Poor",
-          "tide_status": "漲潮"
+          "tide_status": null
         },
         {
           "date": "2026-12-22",
@@ -5248,37 +4944,6 @@
       ],
       "tide_location_name": "屏東縣牡丹鄉",
       "tides": [
-        {
-          "date": "2026-12-21",
-          "lunar_date": "2026-11-13",
-          "tide_range": "中",
-          "events": [
-            {
-              "time": "04:57",
-              "datetime": "2026-12-21T04:57:00+08:00",
-              "type": "滿潮",
-              "height_cm": "54"
-            },
-            {
-              "time": "09:53",
-              "datetime": "2026-12-21T09:53:00+08:00",
-              "type": "乾潮",
-              "height_cm": "19"
-            },
-            {
-              "time": "15:54",
-              "datetime": "2026-12-21T15:54:00+08:00",
-              "type": "滿潮",
-              "height_cm": "80"
-            },
-            {
-              "time": "22:59",
-              "datetime": "2026-12-21T22:59:00+08:00",
-              "type": "乾潮",
-              "height_cm": "-35"
-            }
-          ]
-        },
         {
           "date": "2026-12-22",
           "lunar_date": "2026-11-14",
